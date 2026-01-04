@@ -1,5 +1,7 @@
 # Wanderlust 
 
+🌐 Live Demo: https://wanderlust-epwg.onrender.com
+
 Wanderlust is a full-stack Airbnb-like web application built using Node.js, Express, MongoDB, and EJS.  
 Users can explore listings, create new places, upload images, and leave reviews.
 
